@@ -1,409 +1,254 @@
 <!DOCTYPE html>
+
 <html lang="fr">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <meta name="description" content="Projets web et académiques de Belaouche Abd Ellah : plateforme artisans/clients, plateforme web de restaurant SAMMOLLO et travaux en programmation.">
-    <title>Projets | Belaouche Abd Ellah</title>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <link rel="icon" type="image/svg+xml" href="images/logo-abdou.svg">
-    <link rel="stylesheet" href="css/style.css">
-</head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<meta content="Découvrez les projets web et travaux algorithmiques de Belaouche Abd Ellah, avec démonstrations et liens GitHub." name="description"/>
+<title>Projets | Belaouche Abd Ellah</title>
+<link href="https://fonts.googleapis.com" rel="preconnect"/>
+<link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet"/>
+<link href="images/logo-abdou.svg" rel="icon" type="image/svg+xml"/>
+<link href="css/style.css?v=22" rel="stylesheet"/>
+<script>try{document.documentElement.dataset.theme=localStorage.getItem("portfolio-theme")||"dark"}catch(e){}</script><meta content="Découvrez les projets web et travaux algorithmiques de Belaouche Abd Ellah, avec démonstrations et liens GitHub." property="og:description"/><meta content="Projets | Belaouche Abd Ellah" property="og:title"/><meta content="website" property="og:type"/></head>
 <body>
-    <a class="skip-link" href="#contenu">Aller au contenu principal</a>
-
-    <header class="site-header">
-        <nav class="navbar" aria-label="Navigation principale">
-            <a class="navbar__logo" href="index.html" aria-label="Accueil - Belaouche Abd Ellah">Abd Ellah<span>.</span></a>
-            <button class="navbar__toggle" type="button" aria-controls="navigation-menu" aria-expanded="false">
-                <span></span><span></span><span></span><span class="sr-only">Ouvrir le menu</span>
-            </button>
-            <ul class="navbar__menu" id="navigation-menu">
-                <li><a href="index.html">Accueil</a></li>
-                <li><a href="a-propos.html">À propos</a></li>
-                <li><a class="is-active" href="projets.html" aria-current="page">Projets</a></li>
-                <li><a href="competences.html">Compétences</a></li>
-                <li><a href="contact.html">Contact</a></li>
-                <li>
-                    <a class="navbar__cta" href="cv/cv-abd-ellah.pdf" download>
-                        <svg class="icon icon-download" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <path d="M12 3v11"></path>
-                            <path d="m7 10 5 5 5-5"></path>
-                            <path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"></path>
-                            <path d="M8 21h8"></path>
-                        </svg>
-                        Télécharger CV
-                    </a>
-                </li>
-            </ul>
-        </nav>
-    </header>
-
-    <main id="contenu">
-        <section class="projects-hero section">
-            <div class="container projects-hero__panel reveal">
-                <div class="projects-hero__content">
-                    <p class="projects-hero__badge">
-                        <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                            <path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5Z"></path>
-                            <path d="M3 10h18"></path>
-                        </svg>
-                        Projets
-                    </p>
-
-                    <h1>
-                        Des projets
-                        <br>
-                        orientés <span class="projects-hero__blue">web, données</span>
-                        <br>
-                        et <span class="projects-hero__purple">logique applicative.</span>
-                    </h1>
-
-                    <div class="projects-hero__rule" aria-hidden="true"></div>
-
-                    <p class="projects-hero__intro">
-                        Découvrez une sélection de mes réalisations académiques et personnelles.
-                        Chaque projet reflète ma passion pour le développement, la résolution de
-                        problèmes et la création de solutions utiles et performantes.
-                    </p>
-
-                    <div class="projects-hero__features" aria-label="Qualités des projets">
-                        <div class="projects-hero__feature">
-                            <span>
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="m9 18-6-6 6-6"></path>
-                                    <path d="m15 6 6 6-6 6"></path>
-                                    <path d="m13 4-2 16"></path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong>Code propre</strong>
-                                <p>Structure claire et maintenable</p>
-                            </div>
-                        </div>
-
-                        <div class="projects-hero__feature">
-                            <span class="projects-hero__feature-icon--purple">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <ellipse cx="12" cy="5" rx="7" ry="3"></ellipse>
-                                    <path d="M5 5v6c0 1.7 3.1 3 7 3s7-1.3 7-3V5"></path>
-                                    <path d="M5 11v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong>Données maîtrisées</strong>
-                                <p>Gestion et organisation efficaces</p>
-                            </div>
-                        </div>
-
-                        <div class="projects-hero__feature">
-                            <span class="projects-hero__feature-icon--green">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M4.5 16.5 3 21l4.5-1.5"></path>
-                                    <path d="M7.5 19.5 19 8l-3-3L4.5 16.5Z"></path>
-                                    <path d="M15 5c2-1.8 4.6-2.1 6-2-0.1 1.4-.2 4-2 6"></path>
-                                    <path d="M11 9 7 8l-2 2 4 2"></path>
-                                    <path d="M15 13l1 4-2 2-2-4"></path>
-                                </svg>
-                            </span>
-                            <div>
-                                <strong>Solutions utiles</strong>
-                                <p>Des projets pensés pour résoudre des besoins réels</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="projects-hero__stats" aria-label="Statistiques des projets">
-                        <div>
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5Z"></path>
-                            </svg>
-                            <strong>5+</strong>
-                            <span>Projets réalisés</span>
-                        </div>
-                        <div>
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <path d="m9 18-6-6 6-6"></path>
-                                <path d="m15 6 6 6-6 6"></path>
-                            </svg>
-                            <strong>2</strong>
-                            <span>Langages principaux</span>
-                        </div>
-                        <div>
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <path d="m12 3 9 5-9 5-9-5Z"></path>
-                                <path d="m3 13 9 5 9-5"></path>
-                                <path d="m3 18 9 5 9-5"></path>
-                            </svg>
-                            <strong>6+</strong>
-                            <span>Technologies utilisées</span>
-                        </div>
-                        <div>
-                            <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"></path>
-                                <circle cx="9" cy="7" r="4"></circle>
-                                <path d="M22 21v-2a4 4 0 0 0-3-3.87"></path>
-                                <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                            </svg>
-                            <strong>100%</strong>
-                            <span>Engagement &amp; rigueur</span>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="projects-hero__visual" aria-hidden="true">
-                    <img src="images/profile/projet.png" alt="">
-                </div>
-
-                <p class="projects-hero__note">
-                    <span aria-hidden="true">
-                        <svg viewBox="0 0 24 24" focusable="false">
-                            <path d="m12 3 2.5 5.9 6.4.6-4.8 4.2 1.4 6.3-5.5-3.3L6.5 20l1.4-6.3-4.8-4.2 6.4-.6Z"></path>
-                        </svg>
-                    </span>
-                    Chaque ligne de code est une étape vers de <strong>meilleures solutions.</strong>
-                </p>
-            </div>
-        </section>
-
-        <section class="section projects-list-section">
-            <div class="container project-stack project-stack--cards">
-                <article class="project-card reveal">
-                    <div class="project-card__rail" aria-hidden="true">
-                        <span class="project-card__number">01</span>
-                        <span class="project-card__line"></span>
-                        <span class="project-card__icon">
-                            <svg viewBox="0 0 24 24" focusable="false">
-                                <path d="M16 11c1.7 0 3-1.3 3-3s-1.3-3-3-3-3 1.3-3 3 1.3 3 3 3Z"></path>
-                                <path d="M8 11c1.7 0 3-1.3 3-3S9.7 5 8 5 5 6.3 5 8s1.3 3 3 3Z"></path>
-                                <path d="M2.5 19c.7-3.2 2.6-5 5.5-5 1.4 0 2.5.4 3.4 1.1"></path>
-                                <path d="M12.6 19.2 15.3 22l6.2-6.2"></path>
-                                <path d="M13 14.4c.8-.3 1.8-.4 3-.4 2.4 0 4.1 1.1 5 3"></path>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <div class="project-card__main">
-                        <span class="project-card__label">Projet principal • Fin d'études</span>
-                        <h2>Taskly — Plateforme de mise en relation entre artisans et clients</h2>
-                        <p>
-                            Taskly est une application web qui permet de rapprocher des clients recherchant un service et des artisans proposant leurs compétences. La plateforme facilite la publication et le suivi des demandes, la gestion des artisans, des services, des avis et des signalements, ainsi qu'un espace d'administration et un support.
-                        </p>
-                        <div class="project-card__actions">
-                            <a class="project-card__btn project-card__btn--primary" href="https://taskly-platform-sigma.vercel.app/" target="_blank" rel="noopener noreferrer">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M14 3h7v7"></path>
-                                    <path d="M10 14 21 3"></path>
-                                    <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
-                                </svg>
-                                Voir le projet
-                            </a>
-                            <a class="project-card__btn project-card__btn--secondary" href="https://github.com/SAmmollo" target="_blank" rel="noopener noreferrer">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.2-.4 6.5-1.6 6.5-7A5.4 5.4 0 0 0 19 3.8 5 5 0 0 0 18.9.2s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C5.3-.2 4.1.2 4.1.2A5 5 0 0 0 4 3.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.5 7a4.8 4.8 0 0 0-1 3.5v4"></path>
-                                    <path d="M9 18c-4.5 2-4.5-2-6-2"></path>
-                                </svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card__side">
-                        <h3>Fonctionnalités principales</h3>
-                        <ul class="project-card__list project-card__list--columns project-card__list--eight">
-                            <li>Authentification et gestion des utilisateurs</li>
-                            <li>Gestion des artisans et des services</li>
-                            <li>Publication et suivi des demandes</li>
-                            <li>Système d'avis et de commentaires</li>
-                            <li>Signalement des utilisateurs</li>
-                            <li>Espace d'administration complet</li>
-                            <li>Module de contact et support</li>
-                            <li>Interface responsive</li>
-                        </ul>
-                        <h3>Technologies utilisées</h3>
-                        <div class="project-card__techs">
-                            <span class="project-tech project-tech--html"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="" decoding="async">HTML5</span>
-                            <span class="project-tech project-tech--css"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" decoding="async">CSS3</span>
-                            <span class="project-tech project-tech--js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" decoding="async">JavaScript</span>
-                            <span class="project-tech project-tech--node">
-                                <svg class="project-tech__node-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                                    <path d="M32 5 55 18.5v27L32 59 9 45.5v-27L32 5Z"></path>
-                                    <text x="32" y="40" text-anchor="middle">JS</text>
-                                </svg>
-                                Node.js
-                            </span>
-                            <span class="project-tech project-tech--express"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="" decoding="async">Express.js</span>
-                            <span class="project-tech project-tech--mysql"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="" decoding="async">MySQL</span>
-                        </div>
-                        <h3>Mon rôle</h3>
-                        <p>
-                            Développement de l'interface utilisateur, logique côté serveur (API), gestion des routes, intégration de la base de données, sécurité et déploiement.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-card__rail" aria-hidden="true">
-                        <span class="project-card__number">02</span>
-                        <span class="project-card__line"></span>
-                        <span class="project-card__icon">
-                            <svg viewBox="0 0 24 24" focusable="false">
-                                <path d="M3 11h18"></path>
-                                <path d="M5 11v8h14v-8"></path>
-                                <path d="M8 19v-5h3v5"></path>
-                                <path d="M14 14h2"></path>
-                                <path d="M6 8c0-2.2 1.8-4 4-4h4c2.2 0 4 1.8 4 4"></path>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <div class="project-card__main">
-                        <span class="project-card__label">Projet académique • 2e année de Licence</span>
-                        <h2>SAMMOLLO — Plateforme web de restaurant</h2>
-                        <p>
-                            SAMMOLLO est une plateforme web responsive conçue pour un restaurant. Elle permet de consulter la carte, passer des commandes avec vérification par e-mail, contacter le restaurant, découvrir les événements et administrer le contenu depuis un espace sécurisé.
-                        </p>
-                        <div class="project-card__actions">
-                            <a class="project-card__btn project-card__btn--primary" href="https://sammollo.vercel.app" target="_blank" rel="noopener noreferrer">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M14 3h7v7"></path>
-                                    <path d="M10 14 21 3"></path>
-                                    <path d="M21 14v5a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5"></path>
-                                </svg>
-                                Voir le projet
-                            </a>
-                            <a class="project-card__btn project-card__btn--secondary" href="https://github.com/SAmmollo" target="_blank" rel="noopener noreferrer">
-                                <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false">
-                                    <path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.2-.4 6.5-1.6 6.5-7A5.4 5.4 0 0 0 19 3.8 5 5 0 0 0 18.9.2s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C5.3-.2 4.1.2 4.1.2A5 5 0 0 0 4 3.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.5 7a4.8 4.8 0 0 0-1 3.5v4"></path>
-                                    <path d="M9 18c-4.5 2-4.5-2-6-2"></path>
-                                </svg>
-                                GitHub
-                            </a>
-                        </div>
-                    </div>
-
-                    <div class="project-card__side">
-                        <h3>Fonctionnalités principales</h3>
-                        <ul class="project-card__list project-card__list--columns project-card__list--six">
-                            <li>Carte et produits dynamiques</li>
-                            <li>Commandes avec vérification par e-mail</li>
-                            <li>Espace d'administration sécurisé</li>
-                            <li>Gestion des produits, catégories et événements</li>
-                            <li>Gestion et réponse aux messages clients</li>
-                            <li>Interface responsive</li>
-                        </ul>
-                        <h3>Technologies utilisées</h3>
-                        <div class="project-card__techs">
-                            <span class="project-tech project-tech--html"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="" decoding="async">HTML5</span>
-                            <span class="project-tech project-tech--css"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="" decoding="async">CSS3</span>
-                            <span class="project-tech project-tech--js"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="" decoding="async">JavaScript</span>
-                            <span class="project-tech project-tech--node">
-                                <svg class="project-tech__node-logo" viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-                                    <path d="M32 5 55 18.5v27L32 59 9 45.5v-27L32 5Z"></path>
-                                    <text x="32" y="40" text-anchor="middle">JS</text>
-                                </svg>
-                                Node.js
-                            </span>
-                            <span class="project-tech project-tech--express"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg" alt="" decoding="async">Express.js</span>
-                            <span class="project-tech project-tech--mysql"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg" alt="" decoding="async">MySQL</span>
-                        </div>
-                        <h3>Mon rôle</h3>
-                        <p>
-                            Conception et développement de l'interface, mise en place du serveur avec Node.js et Express.js, intégration de la base de données, développement de l'espace d'administration, sécurisation des fonctionnalités et déploiement de l'application.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="project-card reveal">
-                    <div class="project-card__rail" aria-hidden="true">
-                        <span class="project-card__number">03</span>
-                        <span class="project-card__line"></span>
-                        <span class="project-card__icon">
-                            <svg viewBox="0 0 24 24" focusable="false">
-                                <path d="m9 18-6-6 6-6"></path>
-                                <path d="m15 6 6 6-6 6"></path>
-                                <path d="m13 4-2 16"></path>
-                            </svg>
-                        </span>
-                    </div>
-
-                    <div class="project-card__main">
-                        <h2>Travaux de programmation et algorithmique</h2>
-                        <p>
-                            Ensemble de travaux réalisés durant ma formation pour renforcer ma logique algorithmique et mes compétences en programmation. Ces travaux couvrent plusieurs concepts fondamentaux et structures de données.
-                        </p>
-                        <h3>Langages utilisés</h3>
-                        <div class="project-card__techs project-card__techs--compact">
-                            <span class="project-tech project-tech--c"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" alt="" decoding="async">C</span>
-                            <span class="project-tech project-tech--python"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="" decoding="async">Python</span>
-                        </div>
-                    </div>
-
-                    <div class="project-card__side">
-                        <h3>Contenu abordé</h3>
-                        <ul class="project-card__list project-card__list--columns project-card__list--seven">
-                            <li>Tableaux et chaînes de caractères</li>
-                            <li>Fonctions et procédures</li>
-                            <li>Conditions et boucles</li>
-                            <li>Algorithmes de tri et de recherche</li>
-                            <li>Structures de données (listes, piles, files, arbres)</li>
-                            <li>Résolution de problèmes</li>
-                            <li>Programmation modulaire</li>
-                        </ul>
-                        <h3>Objectif</h3>
-                        <p>
-                            Développer la logique, améliorer la résolution de problèmes et consolider les bases théoriques de la programmation.
-                        </p>
-                    </div>
-                </article>
-
-                <article class="project-card reveal" id="simplex-solver">
-                    <div class="project-card__rail" aria-hidden="true"><span class="project-card__number">04</span><span class="project-card__line"></span><span class="project-card__icon">
-<svg focusable="false" viewbox="0 0 24 24">
+<a class="skip-link" href="#contenu"><span data-en="Skip to main content" data-fr="Aller au contenu principal">Aller au contenu principal</span></a>
+<header class="site-header">
+<nav aria-label="Navigation principale" class="navbar">
+<a aria-label="Accueil - Belaouche Abd Ellah" class="navbar__logo" href="index.html"><img alt="" height="30" src="images/logo-abdou.svg" width="30"/> Abdou<span>.</span></a>
+<button aria-controls="navigation-menu" aria-expanded="false" class="navbar__toggle" type="button">
+<span></span><span></span><span></span><span class="sr-only"><span data-en="Open menu" data-fr="Ouvrir le menu">Ouvrir le menu</span></span>
+</button>
+<ul class="navbar__menu" id="navigation-menu">
+<li><a href="index.html"><span data-en="Home" data-fr="Accueil">Accueil</span></a></li>
+<li><a href="a-propos.html"><span data-en="About" data-fr="À propos">À propos</span></a></li>
+<li><a aria-current="page" class="is-active" href="projets.html"><span data-en="Projects" data-fr="Projets">Projets</span></a></li>
+<li><a href="competences.html"><span data-en="Skills" data-fr="Compétences">Compétences</span></a></li>
+<li><a href="contact.html">Contact</a></li>
+<li><button aria-label="English / Français" class="language-toggle" type="button">EN</button></li><li><button aria-label="Activer le thème clair" aria-pressed="false" class="theme-toggle" type="button">☀ Mode clair</button></li><li>
+<a class="navbar__cta" download="" href="cv/cv-abd-ellah.pdf">
+<svg aria-hidden="true" class="icon icon-download" focusable="false" viewbox="0 0 24 24">
+<path d="M12 3v11"></path>
+<path d="m7 10 5 5 5-5"></path>
+<path d="M5 15v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"></path>
+<path d="M8 21h8"></path>
+</svg> <span data-en="Download CV" data-fr="Télécharger CV">Télécharger CV</span> </a>
+</li></ul>
+</nav>
+</header>
+<main id="contenu">
+<section class="projects-hero section">
+<div class="container projects-hero__panel reveal">
+<div class="projects-hero__content">
+<p class="projects-hero__badge">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5Z"></path>
+<path d="M3 10h18"></path>
+</svg> <span data-en="Projects" data-fr="Projets">Projets</span> </p>
+<h1> <span data-en="Projects" data-fr="Des projets">Des projets</span> <br/> <span data-en="focused on" data-fr="orientés">orientés</span> <span class="projects-hero__blue"><span data-en="web, data" data-fr="web, données">web, données</span></span>
+<br/> <span data-en="and" data-fr="et">et</span> <span class="projects-hero__purple"><span data-en="application logic." data-fr="logique applicative.">logique applicative.</span></span>
+</h1>
+<div aria-hidden="true" class="projects-hero__rule"></div>
+<p class="projects-hero__intro"> <span data-en="Explore a selection of my academic and personal work. Each project reflects my passion for development, problem-solving and useful, efficient solutions." data-fr="Découvrez une sélection de mes réalisations académiques et personnelles. Chaque projet reflète ma passion pour le développement, la résolution de problèmes et la création de solutions utiles et performantes.">Découvrez une sélection de mes réalisations académiques et personnelles. Chaque projet reflète ma passion pour le développement, la résolution de problèmes et la création de solutions utiles et performantes.</span> </p>
+<div aria-label="Qualités des projets" class="projects-hero__features">
+<div class="projects-hero__feature">
+<span>
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
 <path d="m9 18-6-6 6-6"></path>
 <path d="m15 6 6 6-6 6"></path>
 <path d="m13 4-2 16"></path>
 </svg>
-</span></div>
-                    <div class="project-card__main"><span class="project-card__label">Projet web • Recherche opérationnelle</span><h2>Simplex Solver — Plateforme pédagogique de programmation linéaire</h2><p>Application web consacrée à la résolution de problèmes de programmation linéaire par la méthode du simplexe, associant outils de calcul et ressources pédagogiques.</p><img class="optimization-preview" src="images/profile/simplex-apercu.png" alt="Illustration de Simplex Solver" loading="lazy"><div class="project-card__actions"><a class="project-card__btn project-card__btn--secondary" href="https://github.com/SAmmollo/simplex-solver" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.2-.4 6.5-1.6 6.5-7A5.4 5.4 0 0 0 19 3.8 5 5 0 0 0 18.9.2s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C5.3-.2 4.1.2 4.1.2A5 5 0 0 0 4 3.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.5 7a4.8 4.8 0 0 0-1 3.5v4"></path>
-<path d="M9 18c-4.5 2-4.5-2-6-2"></path>
-</svg> Voir sur GitHub</a></div></div>
-                    <div class="project-card__side"><h3>Fonctionnalités principales</h3><ul class="project-card__list project-card__list--columns"><li>Résolution de problèmes de programmation linéaire</li><li>Méthode du simplexe</li><li>Cours et exercices</li><li>Historique et export PDF</li><li>Espace utilisateur</li></ul><h3>Technologies utilisées</h3><div class="project-card__techs"><span class="project-tech">Python</span><span class="project-tech">Flask</span><span class="project-tech">MySQL</span><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span><span class="project-tech">Docker</span></div><h3>Domaine</h3><p>Recherche opérationnelle, optimisation mathématique et développement web.</p></div>
-                </article>
-                <article class="project-card reveal" id="branch-and-bound">
-                    <div class="project-card__rail" aria-hidden="true"><span class="project-card__number">05</span><span class="project-card__line"></span><span class="project-card__icon">
-<svg focusable="false" viewbox="0 0 24 24">
+</span>
+<div>
+<strong><span data-en="Clean code" data-fr="Code propre">Code propre</span></strong>
+<p><span data-en="Clear and maintainable structure" data-fr="Structure claire et maintenable">Structure claire et maintenable</span></p>
+</div>
+</div>
+<div class="projects-hero__feature">
+<span class="projects-hero__feature-icon--purple">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<ellipse cx="12" cy="5" rx="7" ry="3"></ellipse>
+<path d="M5 5v6c0 1.7 3.1 3 7 3s7-1.3 7-3V5"></path>
+<path d="M5 11v6c0 1.7 3.1 3 7 3s7-1.3 7-3v-6"></path>
+</svg>
+</span>
+<div>
+<strong><span data-en="Effective data handling" data-fr="Données maîtrisées">Données maîtrisées</span></strong>
+<p><span data-en="Efficient management and organization" data-fr="Gestion et organisation efficaces">Gestion et organisation efficaces</span></p>
+</div>
+</div>
+<div class="projects-hero__feature">
+<span class="projects-hero__feature-icon--green">
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="M4.5 16.5 3 21l4.5-1.5"></path>
+<path d="M7.5 19.5 19 8l-3-3L4.5 16.5Z"></path>
+<path d="M15 5c2-1.8 4.6-2.1 6-2-0.1 1.4-.2 4-2 6"></path>
+<path d="M11 9 7 8l-2 2 4 2"></path>
+<path d="M15 13l1 4-2 2-2-4"></path>
+</svg>
+</span>
+<div>
+<strong><span data-en="Useful solutions" data-fr="Solutions utiles">Solutions utiles</span></strong>
+<p><span data-en="Projects designed to address real needs" data-fr="Des projets pensés pour résoudre des besoins réels">Des projets pensés pour résoudre des besoins réels</span></p>
+</div>
+</div>
+</div>
+<div aria-label="Statistiques des projets" class="projects-hero__stats">
+<div>
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="M3 7.5A2.5 2.5 0 0 1 5.5 5H9l2 2h7.5A2.5 2.5 0 0 1 21 9.5v7A2.5 2.5 0 0 1 18.5 19h-13A2.5 2.5 0 0 1 3 16.5Z"></path>
+</svg>
+<strong>5</strong>
+<span><span data-en="Featured projects" data-fr="Projets présentés">Projets présentés</span></span>
+</div>
+<div>
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
 <path d="m9 18-6-6 6-6"></path>
 <path d="m15 6 6 6-6 6"></path>
-<path d="m13 4-2 16"></path>
 </svg>
-</span></div>
-                    <div class="project-card__main"><span class="project-card__label">Projet web • Recherche opérationnelle</span><h2>Branch and Bound — Plateforme pédagogique d’optimisation entière</h2><p>Application web dédiée à la méthode Branch and Bound (séparation et évaluation), pour étudier et résoudre des problèmes d’optimisation en nombres entiers.</p><img class="optimization-preview" src="images/profile/branch-hero.webp" alt="Illustration de Branch and Bound" loading="lazy"><div class="project-card__actions"><a class="project-card__btn project-card__btn--secondary" href="https://github.com/SAmmollo/branch-and-bound" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
-<path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3.2-.4 6.5-1.6 6.5-7A5.4 5.4 0 0 0 19 3.8 5 5 0 0 0 18.9.2s-1.2-.4-3.9 1.5a13.4 13.4 0 0 0-7 0C5.3-.2 4.1.2 4.1.2A5 5 0 0 0 4 3.8a5.4 5.4 0 0 0-1.5 3.7c0 5.4 3.3 6.6 6.5 7a4.8 4.8 0 0 0-1 3.5v4"></path>
-<path d="M9 18c-4.5 2-4.5-2-6-2"></path>
-</svg> Voir sur GitHub</a></div></div>
-                    <div class="project-card__side"><h3>Fonctionnalités principales</h3><ul class="project-card__list project-card__list--columns"><li>Résolution de problèmes d’optimisation entière</li><li>Méthode Branch and Bound</li><li>Cours et exercices</li><li>Interface français / anglais</li><li>Export de résultats</li></ul><h3>Technologies utilisées</h3><div class="project-card__techs"><span class="project-tech">Python</span><span class="project-tech">Flask</span><span class="project-tech">NumPy</span><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span><span class="project-tech">Matplotlib</span></div><h3>Domaine</h3><p>Recherche opérationnelle, optimisation mathématique et développement web.</p></div>
-                </article>
-            </div>
-        </section>
-    </main>
-
-    <footer class="site-footer">
-        <div class="container footer__grid">
-            <p>© 2026 Belaouche Abd Ellah. Portfolio personnel.</p>
-            <nav aria-label="Navigation secondaire">
-                <a href="index.html">Accueil</a>
-                <a href="a-propos.html">À propos</a>
-                <a href="projets.html">Projets</a>
-                <a href="competences.html">Compétences</a>
-                <a href="contact.html">Contact</a>
-            </nav>
-        </div>
-    </footer>
-
-    <script src="js/script.js"></script>
+<strong>2</strong>
+<span><span data-en="Main languages" data-fr="Langages principaux">Langages principaux</span></span>
+</div>
+<div>
+<svg aria-hidden="true" focusable="false" viewbox="0 0 24 24">
+<path d="m12 3 9 5-9 5-9-5Z"></path>
+<path d="m3 13 9 5 9-5"></path>
+<path d="m3 18 9 5 9-5"></path>
+</svg>
+<strong>6+</strong>
+<span><span data-en="Technologies used" data-fr="Technologies utilisées">Technologies utilisées</span></span>
+</div>
+</div>
+</div>
+<div aria-hidden="true" class="projects-hero__visual">
+<img alt="" decoding="async" height="1164" loading="lazy" src="images/profile/projet.webp" width="1351"/>
+</div>
+<p class="projects-hero__note">
+<span aria-hidden="true">
+<svg focusable="false" viewbox="0 0 24 24">
+<path d="m12 3 2.5 5.9 6.4.6-4.8 4.2 1.4 6.3-5.5-3.3L6.5 20l1.4-6.3-4.8-4.2 6.4-.6Z"></path>
+</svg>
+</span> <span data-en="Every line of code is a step toward" data-fr="Chaque ligne de code est une étape vers de">Chaque ligne de code est une étape vers de</span> <strong><span data-en="better solutions." data-fr="meilleures solutions.">meilleures solutions.</span></strong>
+</p>
+</div>
+</section>
+<section class="section projects-list-section">
+<div class="container explore-head"><h2><span data-en="Explore my projects" data-fr="Explorer mes projets">Explorer mes projets</span></h2><p><span data-en="Web applications, operations research and academic work." data-fr="Applications web, recherche opérationnelle et travaux universitaires.">Applications web, recherche opérationnelle et travaux universitaires.</span></p><div class="explore-tools"><div class="filter-buttons"><button aria-pressed="true" data-filter="all" type="button"><span data-en="All" data-fr="Tous">Tous</span></button><button aria-pressed="false" data-filter="web" type="button"><span data-en="Web applications" data-fr="Applications web">Applications web</span></button><button aria-pressed="false" data-filter="opt" type="button"><span data-en="Optimization" data-fr="Optimisation">Optimisation</span></button><button aria-pressed="false" data-filter="academic" type="button"><span data-en="Academic" data-fr="Académique">Académique</span></button></div><input aria-label="Rechercher un projet" id="project-search" placeholder="Rechercher un projet…" type="search"/></div><p aria-live="polite" id="project-count"></p></div><div class="container explore-grid">
+<article class="explore-card" data-category="web academic"><img alt="" class="explore-image" loading="lazy" src="images/profile/taskly-home.png"/>
+<div class="project-card__main">
+<span class="project-card__label"><span data-en="Main project • Final year" data-fr="Projet principal • Fin d'études">Projet principal • Fin d'études</span></span>
+<h2><span data-en="Taskly — Platform connecting artisans and customers" data-fr="Taskly — Plateforme de mise en relation entre artisans et clients">Taskly — Plateforme de mise en relation entre artisans et clients</span></h2>
+<p> <span data-en="Taskly connects customers seeking services with skilled artisans. It supports request posting and tracking, artisan and service management, reviews, reports, administration and support." data-fr="Taskly est une application web qui permet de rapprocher des clients recherchant un service et des artisans proposant leurs compétences. La plateforme facilite la publication et le suivi des demandes, la gestion des artisans, des services, des avis et des signalements, ainsi qu'un espace d'administration et un support.">Taskly est une application web qui permet de rapprocher des clients recherchant un service et des artisans proposant leurs compétences. La plateforme facilite la publication et le suivi des demandes, la gestion des artisans, des services, des avis et des signalements, ainsi qu'un espace d'administration et un support.</span> </p>
+<div class="project-card__techs">
+<span class="project-tech project-tech--html"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>HTML5</span>
+<span class="project-tech project-tech--css"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>CSS3</span>
+<span class="project-tech project-tech--js"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>JavaScript</span>
+<span class="project-tech project-tech--node">
+<svg aria-hidden="true" class="project-tech__node-logo" focusable="false" viewbox="0 0 64 64">
+<path d="M32 5 55 18.5v27L32 59 9 45.5v-27L32 5Z"></path>
+<text text-anchor="middle" x="32" y="40">JS</text>
+</svg>
+                                Node.js
+                            </span>
+<span class="project-tech project-tech--express"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"/>Express.js</span>
+<span class="project-tech project-tech--mysql"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"/>MySQL</span>
+</div><details class="explore-details"><summary><span data-en="Project details" data-fr="Détails du projet">Détails du projet</span></summary><div class="project-card__side">
+<h3><span data-en="Key features" data-fr="Fonctionnalités principales">Fonctionnalités principales</span></h3>
+<ul class="project-card__list project-card__list--columns project-card__list--eight">
+<li><span data-en="Authentication and user management" data-fr="Authentification et gestion des utilisateurs">Authentification et gestion des utilisateurs</span></li>
+<li><span data-en="Artisan and service management" data-fr="Gestion des artisans et des services">Gestion des artisans et des services</span></li>
+<li><span data-en="Request posting and tracking" data-fr="Publication et suivi des demandes">Publication et suivi des demandes</span></li>
+<li><span data-en="Reviews and comments" data-fr="Système d'avis et de commentaires">Système d'avis et de commentaires</span></li>
+<li><span data-en="User reporting" data-fr="Signalement des utilisateurs">Signalement des utilisateurs</span></li>
+<li><span data-en="Full administration area" data-fr="Espace d'administration complet">Espace d'administration complet</span></li>
+<li><span data-en="Contact and support module" data-fr="Module de contact et support">Module de contact et support</span></li>
+<li><span data-en="Responsive interface" data-fr="Interface responsive">Interface responsive</span></li>
+</ul>
+<h3><span data-en="Technologies used" data-fr="Technologies utilisées">Technologies utilisées</span></h3>
+<h3><span data-en="My role" data-fr="Mon rôle">Mon rôle</span></h3>
+<p> <span data-en="User interface development, server-side logic (API), routing, database integration, security and deployment." data-fr="Développement de l'interface utilisateur, logique côté serveur (API), gestion des routes, intégration de la base de données, sécurité et déploiement.">Développement de l'interface utilisateur, logique côté serveur (API), gestion des routes, intégration de la base de données, sécurité et déploiement.</span> </p>
+</div></details><div class="project-card__actions"><a class="btn btn--primary" href="https://github.com/SAmmollo" rel="noopener noreferrer" target="_blank"><span data-en="GitHub profile" data-fr="Profil GitHub">Profil GitHub</span></a>
+<a class="btn btn--secondary" href="https://taskly-platform-sigma.vercel.app/" rel="noopener noreferrer" target="_blank"><span data-en="View demo ↗" data-fr="Voir la démo ↗">Voir la démo ↗</span></a>
+</div></div>
+</article><article class="explore-card" data-category="opt" id="simplex-solver"><img alt="" class="explore-image" loading="lazy" src="images/profile/simplex-apercu.webp"/>
+<div class="project-card__main"><span class="project-card__label"><span data-en="Web project • Operations research" data-fr="Projet web • Recherche opérationnelle">Projet web • Recherche opérationnelle</span></span><h2><span data-en="Simplex Solver — Educational linear programming platform" data-fr="Simplex Solver — Plateforme pédagogique de programmation linéaire">Simplex Solver — Plateforme pédagogique de programmation linéaire</span></h2><p><span data-en="Web application for solving linear programming problems using the simplex method, combining calculation tools and educational resources." data-fr="Application web consacrée à la résolution de problèmes de programmation linéaire par la méthode du simplexe, associant outils de calcul et ressources pédagogiques.">Application web consacrée à la résolution de problèmes de programmation linéaire par la méthode du simplexe, associant outils de calcul et ressources pédagogiques.</span></p><div class="project-card__techs"><span class="project-tech">Python</span><span class="project-tech">Flask</span><span class="project-tech">MySQL</span><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span><span class="project-tech">Docker</span></div><details class="explore-details"><summary><span data-en="Project details" data-fr="Détails du projet">Détails du projet</span></summary><div class="project-card__side"><h3><span data-en="Key features" data-fr="Fonctionnalités principales">Fonctionnalités principales</span></h3><ul class="project-card__list project-card__list--columns"><li><span data-en="Solving linear programming problems" data-fr="Résolution de problèmes de programmation linéaire">Résolution de problèmes de programmation linéaire</span></li><li><span data-en="Simplex method" data-fr="Méthode du simplexe">Méthode du simplexe</span></li><li><span data-en="Lessons and exercises" data-fr="Cours et exercices">Cours et exercices</span></li><li><span data-en="History and PDF export" data-fr="Historique et export PDF">Historique et export PDF</span></li><li><span data-en="User area" data-fr="Espace utilisateur">Espace utilisateur</span></li></ul><h3><span data-en="Technologies used" data-fr="Technologies utilisées">Technologies utilisées</span></h3><h3><span data-en="Field" data-fr="Domaine">Domaine</span></h3><p><span data-en="Operations research, mathematical optimization and web development." data-fr="Recherche opérationnelle, optimisation mathématique et développement web.">Recherche opérationnelle, optimisation mathématique et développement web.</span></p></div></details><div class="project-card__actions"><a class="btn btn--primary" href="https://github.com/SAmmollo/simplex-solver" rel="noopener noreferrer" target="_blank"><span data-en="View GitHub" data-fr="Voir GitHub">Voir GitHub</span></a><a class="btn btn--secondary" href="https://simplex-solver-xi.vercel.app" rel="noopener noreferrer" target="_blank"><span data-en="View demo ↗" data-fr="Voir la démo ↗">Voir la démo ↗</span></a>
+</div></div>
+</article><article class="explore-card" data-category="opt" id="branch-and-bound"><img alt="" class="explore-image" loading="lazy" src="images/profile/branch-hero.webp"/>
+<div class="project-card__main"><span class="project-card__label"><span data-en="Web project • Operations research" data-fr="Projet web • Recherche opérationnelle">Projet web • Recherche opérationnelle</span></span><h2><span data-en="Branch and Bound — Educational integer optimization platform" data-fr="Branch and Bound — Plateforme pédagogique d’optimisation entière">Branch and Bound — Plateforme pédagogique d’optimisation entière</span></h2><p><span data-en="Web application dedicated to the Branch and Bound method for studying and solving integer optimization problems." data-fr="Application web dédiée à la méthode Branch and Bound (séparation et évaluation), pour étudier et résoudre des problèmes d’optimisation en nombres entiers.">Application web dédiée à la méthode Branch and Bound (séparation et évaluation), pour étudier et résoudre des problèmes d’optimisation en nombres entiers.</span></p><div class="project-card__techs"><span class="project-tech">Python</span><span class="project-tech">Flask</span><span class="project-tech">NumPy</span><span class="project-tech">HTML</span><span class="project-tech">CSS</span><span class="project-tech">JavaScript</span><span class="project-tech">Matplotlib</span></div><details class="explore-details"><summary><span data-en="Project details" data-fr="Détails du projet">Détails du projet</span></summary><div class="project-card__side"><h3><span data-en="Key features" data-fr="Fonctionnalités principales">Fonctionnalités principales</span></h3><ul class="project-card__list project-card__list--columns"><li><span data-en="Solving integer optimization problems" data-fr="Résolution de problèmes d’optimisation entière">Résolution de problèmes d’optimisation entière</span></li><li><span data-en="Branch and Bound method" data-fr="Méthode Branch and Bound">Méthode Branch and Bound</span></li><li><span data-en="Lessons and exercises" data-fr="Cours et exercices">Cours et exercices</span></li><li><span data-en="French / English interface" data-fr="Interface français / anglais">Interface français / anglais</span></li><li><span data-en="Results export" data-fr="Export de résultats">Export de résultats</span></li></ul><h3><span data-en="Technologies used" data-fr="Technologies utilisées">Technologies utilisées</span></h3><h3><span data-en="Field" data-fr="Domaine">Domaine</span></h3><p><span data-en="Operations research, mathematical optimization and web development." data-fr="Recherche opérationnelle, optimisation mathématique et développement web.">Recherche opérationnelle, optimisation mathématique et développement web.</span></p></div></details><div class="project-card__actions"><a class="btn btn--primary" href="https://github.com/SAmmollo/branch-and-bound" rel="noopener noreferrer" target="_blank"><span data-en="View GitHub" data-fr="Voir GitHub">Voir GitHub</span></a><a class="btn btn--secondary" href="https://branch-and-bound-gules.vercel.app" rel="noopener noreferrer" target="_blank"><span data-en="View demo ↗" data-fr="Voir la démo ↗">Voir la démo ↗</span></a>
+</div></div>
+</article><article class="explore-card" data-category="web academic"><img alt="" class="explore-image" loading="lazy" src="images/profile/sammollo-facade.webp"/>
+<div class="project-card__main">
+<span class="project-card__label"><span data-en="Academic project • Second year of bachelor's degree" data-fr="Projet académique • 2e année de Licence">Projet académique • 2e année de Licence</span></span>
+<h2><span data-en="SAMMOLLO — Restaurant web platform" data-fr="SAMMOLLO — Plateforme web de restaurant">SAMMOLLO — Plateforme web de restaurant</span></h2>
+<p> <span data-en="SAMMOLLO is a responsive restaurant website for browsing the menu, placing email-verified orders, contacting the restaurant, discovering events and managing content through a secure area." data-fr="SAMMOLLO est une plateforme web responsive conçue pour un restaurant. Elle permet de consulter la carte, passer des commandes avec vérification par e-mail, contacter le restaurant, découvrir les événements et administrer le contenu depuis un espace sécurisé.">SAMMOLLO est une plateforme web responsive conçue pour un restaurant. Elle permet de consulter la carte, passer des commandes avec vérification par e-mail, contacter le restaurant, découvrir les événements et administrer le contenu depuis un espace sécurisé.</span> </p>
+<div class="project-card__techs">
+<span class="project-tech project-tech--html"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg"/>HTML5</span>
+<span class="project-tech project-tech--css"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg"/>CSS3</span>
+<span class="project-tech project-tech--js"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg"/>JavaScript</span>
+<span class="project-tech project-tech--node">
+<svg aria-hidden="true" class="project-tech__node-logo" focusable="false" viewbox="0 0 64 64">
+<path d="M32 5 55 18.5v27L32 59 9 45.5v-27L32 5Z"></path>
+<text text-anchor="middle" x="32" y="40">JS</text>
+</svg>
+                                Node.js
+                            </span>
+<span class="project-tech project-tech--express"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/express/express-original.svg"/>Express.js</span>
+<span class="project-tech project-tech--mysql"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original-wordmark.svg"/>MySQL</span>
+</div><details class="explore-details"><summary><span data-en="Project details" data-fr="Détails du projet">Détails du projet</span></summary><div class="project-card__side">
+<h3><span data-en="Key features" data-fr="Fonctionnalités principales">Fonctionnalités principales</span></h3>
+<ul class="project-card__list project-card__list--columns project-card__list--six">
+<li><span data-en="Dynamic menu and products" data-fr="Carte et produits dynamiques">Carte et produits dynamiques</span></li>
+<li><span data-en="Email-verified orders" data-fr="Commandes avec vérification par e-mail">Commandes avec vérification par e-mail</span></li>
+<li><span data-en="Secure administration area" data-fr="Espace d'administration sécurisé">Espace d'administration sécurisé</span></li>
+<li><span data-en="Product, category and event management" data-fr="Gestion des produits, catégories et événements">Gestion des produits, catégories et événements</span></li>
+<li><span data-en="Customer message management and replies" data-fr="Gestion et réponse aux messages clients">Gestion et réponse aux messages clients</span></li>
+<li><span data-en="Responsive interface" data-fr="Interface responsive">Interface responsive</span></li>
+</ul>
+<h3><span data-en="Technologies used" data-fr="Technologies utilisées">Technologies utilisées</span></h3>
+<h3><span data-en="My role" data-fr="Mon rôle">Mon rôle</span></h3>
+<p> <span data-en="Interface design and development, Node.js and Express.js server setup, database integration, administration area development, security and deployment." data-fr="Conception et développement de l'interface, mise en place du serveur avec Node.js et Express.js, intégration de la base de données, développement de l'espace d'administration, sécurisation des fonctionnalités et déploiement de l'application.">Conception et développement de l'interface, mise en place du serveur avec Node.js et Express.js, intégration de la base de données, développement de l'espace d'administration, sécurisation des fonctionnalités et déploiement de l'application.</span> </p>
+</div></details><div class="project-card__actions"><a class="btn btn--primary" href="https://github.com/SAmmollo" rel="noopener noreferrer" target="_blank"><span data-en="GitHub profile" data-fr="Profil GitHub">Profil GitHub</span></a>
+<a class="btn btn--secondary" href="https://sammollo.vercel.app" rel="noopener noreferrer" target="_blank"><span data-en="View demo ↗" data-fr="Voir la démo ↗">Voir la démo ↗</span></a>
+</div></div>
+</article><article class="explore-card" data-category="academic"><img alt="" class="explore-image" loading="lazy" src="images/profile/projet.webp"/>
+<div class="project-card__main">
+<h2><span data-en="Programming and algorithm exercises" data-fr="Travaux de programmation et algorithmique">Travaux de programmation et algorithmique</span></h2>
+<p> <span data-en="Coursework to strengthen algorithmic thinking and programming skills, covering fundamental concepts and data structures." data-fr="Ensemble de travaux réalisés durant ma formation pour renforcer ma logique algorithmique et mes compétences en programmation. Ces travaux couvrent plusieurs concepts fondamentaux et structures de données.">Ensemble de travaux réalisés durant ma formation pour renforcer ma logique algorithmique et mes compétences en programmation. Ces travaux couvrent plusieurs concepts fondamentaux et structures de données.</span> </p>
+<h3><span data-en="Languages used" data-fr="Langages utilisés">Langages utilisés</span></h3>
+<div class="project-card__techs project-card__techs--compact">
+<span class="project-tech project-tech--c"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg"/>C</span>
+<span class="project-tech project-tech--python"><img alt="" decoding="async" loading="lazy" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg"/>Python</span>
+</div>
+<details class="explore-details"><summary><span data-en="Project details" data-fr="Détails du projet">Détails du projet</span></summary><div class="project-card__side">
+<h3><span data-en="Topics covered" data-fr="Contenu abordé">Contenu abordé</span></h3>
+<ul class="project-card__list project-card__list--columns project-card__list--seven">
+<li><span data-en="Arrays and strings" data-fr="Tableaux et chaînes de caractères">Tableaux et chaînes de caractères</span></li>
+<li><span data-en="Functions and procedures" data-fr="Fonctions et procédures">Fonctions et procédures</span></li>
+<li><span data-en="Conditions and loops" data-fr="Conditions et boucles">Conditions et boucles</span></li>
+<li><span data-en="Sorting and searching algorithms" data-fr="Algorithmes de tri et de recherche">Algorithmes de tri et de recherche</span></li>
+<li><span data-en="Data structures (lists, stacks, queues, trees)" data-fr="Structures de données (listes, piles, files, arbres)">Structures de données (listes, piles, files, arbres)</span></li>
+<li><span data-en="Problem solving" data-fr="Résolution de problèmes">Résolution de problèmes</span></li>
+<li><span data-en="Modular programming" data-fr="Programmation modulaire">Programmation modulaire</span></li>
+</ul>
+<h3><span data-en="Objective" data-fr="Objectif">Objectif</span></h3>
+<p> <span data-en="Develop logical thinking, improve problem-solving and consolidate theoretical programming foundations." data-fr="Développer la logique, améliorer la résolution de problèmes et consolider les bases théoriques de la programmation.">Développer la logique, améliorer la résolution de problèmes et consolider les bases théoriques de la programmation.</span> </p>
+</div></details></div>
+</article></div>
+</section>
+</main>
+<footer class="site-footer">
+<div class="container footer__grid">
+<p><span data-en="© 2026 Belaouche Abd Ellah. Personal portfolio." data-fr="© 2026 Belaouche Abd Ellah. Portfolio personnel.">© 2026 Belaouche Abd Ellah. Portfolio personnel.</span></p>
+<nav aria-label="Navigation secondaire">
+<a href="index.html"><span data-en="Home" data-fr="Accueil">Accueil</span></a>
+<a href="a-propos.html"><span data-en="About" data-fr="À propos">À propos</span></a>
+<a href="projets.html"><span data-en="Projects" data-fr="Projets">Projets</span></a>
+<a href="competences.html"><span data-en="Skills" data-fr="Compétences">Compétences</span></a>
+<a href="contact.html">Contact</a>
+</nav>
+</div>
+</footer>
+<script src="js/script.js?v=22"></script>
 </body>
 </html>
